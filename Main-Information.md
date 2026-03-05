@@ -12,7 +12,7 @@
 ### Диаграмма классов Server
 ### Диаграмма классов Client
 ### UseCase-Диаграмма
-
+[text](https://github.com/mandrus-ai/MITP_2026/commit/9f6fad801dec78c59514d0ebd991182872ec106a)
 ## Ход работы
 ### 26.02 - 05.03
 1.
